@@ -2523,9 +2523,9 @@
       "last_published_version": "2026-11-30-40be9ede34-f1-20261201072519"
     },
     "us-sc": {
-      "last_attempt_utc": "2026-11-23T15:30:11.761129+00:00",
-      "last_attempt_outcome": "success",
-      "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/45200663831",
+      "last_attempt_utc": "2026-12-01T07:25:39.911779+00:00",
+      "last_attempt_outcome": "started",
+      "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/46595699466",
       "last_successful_check_utc": "2026-11-23T15:28:54.842073+00:00",
       "source_data_utc": "2026-11-22T21:20:48Z",
       "last_check": {
