@@ -101,8 +101,8 @@
       },
       "last_successful_publication_utc": "2026-11-25T09:07:22.848756+00:00",
       "last_published_version": "2026-11-24-427feef798-f1-20261125090722",
-      "last_attempt_utc": "2026-12-04T15:18:26.098548+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-04T15:19:04.445265+00:00",
+      "last_attempt_outcome": "failure",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/47361529337"
     },
     "us-dc": {
