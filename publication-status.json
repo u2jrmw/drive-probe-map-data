@@ -830,30 +830,30 @@
       "last_published_version": "2026-11-26-1a2afff25f-f1-20261127051539"
     },
     "us-de": {
-      "last_attempt_utc": "2026-12-06T13:46:12.289135+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-06T13:47:13.065014+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/47656871568",
-      "last_successful_check_utc": "2026-11-27T15:23:55.822122+00:00",
-      "source_data_utc": "2026-11-26T21:21:01Z",
+      "last_successful_check_utc": "2026-12-06T13:46:55.036449+00:00",
+      "source_data_utc": "2026-12-05T21:22:02Z",
       "last_check": {
-        "checked_utc": "2026-11-27T15:23:55.822122+00:00",
-        "source_data_utc": "2026-11-26T21:21:01Z",
+        "checked_utc": "2026-12-06T13:46:55.036449+00:00",
+        "source_data_utc": "2026-12-05T21:22:02Z",
         "changed": [
           "roads_-76_38.sqlite",
           "roads_-76_39.sqlite"
         ],
         "reused": [],
         "removed": [],
-        "full_bytes": 40998813,
-        "upload_bytes": 40998813,
-        "duration_seconds": 37.17,
+        "full_bytes": 41027485,
+        "upload_bytes": 41027485,
+        "duration_seconds": 54.64,
         "no_changes": false,
         "published": true,
-        "version": "2026-11-26-25074c43ef-f1-20261127152355",
+        "version": "2026-12-05-a173293121-f1-20261206134655",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-11-27T15:23:55.822122+00:00",
-      "last_published_version": "2026-11-26-25074c43ef-f1-20261127152355"
+      "last_successful_publication_utc": "2026-12-06T13:46:55.036449+00:00",
+      "last_published_version": "2026-12-05-a173293121-f1-20261206134655"
     },
     "us-fl": {
       "last_attempt_utc": "2026-11-27T15:38:12.219396+00:00",
