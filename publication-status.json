@@ -912,17 +912,16 @@
       "last_published_version": "2026-12-05-69da430733-f1-20261206140220"
     },
     "us-ga": {
-      "last_attempt_utc": "2026-12-06T14:05:05.166438+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-06T14:15:56.878257+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/47656871568",
-      "last_successful_check_utc": "2026-11-27T15:44:03.672200+00:00",
-      "source_data_utc": "2026-11-26T21:21:01Z",
+      "last_successful_check_utc": "2026-12-06T14:14:20.693653+00:00",
+      "source_data_utc": "2026-12-05T21:22:02Z",
       "last_check": {
-        "checked_utc": "2026-11-27T15:44:03.672200+00:00",
-        "source_data_utc": "2026-11-26T21:21:01Z",
+        "checked_utc": "2026-12-06T14:14:20.693653+00:00",
+        "source_data_utc": "2026-12-05T21:22:02Z",
         "changed": [
           "roads_-81_32.sqlite",
-          "roads_-82_30.sqlite",
           "roads_-82_31.sqlite",
           "roads_-82_32.sqlite",
           "roads_-82_33.sqlite",
@@ -935,35 +934,36 @@
           "roads_-84_32.sqlite",
           "roads_-84_33.sqlite",
           "roads_-84_34.sqlite",
-          "roads_-85_30.sqlite",
           "roads_-85_31.sqlite",
           "roads_-85_32.sqlite",
           "roads_-85_33.sqlite",
           "roads_-85_34.sqlite",
-          "roads_-86_31.sqlite",
           "roads_-86_33.sqlite",
           "roads_-86_34.sqlite"
         ],
         "reused": [
           "roads_-81_31.sqlite",
+          "roads_-82_30.sqlite",
           "roads_-83_34.sqlite",
           "roads_-84_35.sqlite",
+          "roads_-85_30.sqlite",
           "roads_-85_35.sqlite",
           "roads_-86_30.sqlite",
+          "roads_-86_31.sqlite",
           "roads_-86_32.sqlite",
           "roads_-86_35.sqlite"
         ],
         "removed": [],
-        "full_bytes": 547104080,
-        "upload_bytes": 541963600,
-        "duration_seconds": 428.15,
+        "full_bytes": 547337552,
+        "upload_bytes": 534050128,
+        "duration_seconds": 646.22,
         "no_changes": false,
         "published": true,
-        "version": "2026-11-26-89c0df3735-f1-20261127154403",
+        "version": "2026-12-05-763a3ef817-f1-20261206141420",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-11-27T15:44:03.672200+00:00",
-      "last_published_version": "2026-11-26-89c0df3735-f1-20261127154403"
+      "last_successful_publication_utc": "2026-12-06T14:14:20.693653+00:00",
+      "last_published_version": "2026-12-05-763a3ef817-f1-20261206141420"
     },
     "us-hi": {
       "last_attempt_utc": "2026-11-28T00:09:21.606782+00:00",
