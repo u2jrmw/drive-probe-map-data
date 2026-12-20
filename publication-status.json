@@ -53,16 +53,15 @@
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/50094416980"
     },
     "us-wi": {
-      "last_successful_check_utc": "2026-12-14T06:11:36.296061+00:00",
-      "source_data_utc": "2026-12-13T21:20:59Z",
+      "last_successful_check_utc": "2026-12-20T08:48:12.518025+00:00",
+      "source_data_utc": "2026-12-19T21:20:56Z",
       "last_check": {
-        "checked_utc": "2026-12-14T06:11:36.296061+00:00",
-        "source_data_utc": "2026-12-13T21:20:59Z",
+        "checked_utc": "2026-12-20T08:48:12.518025+00:00",
+        "source_data_utc": "2026-12-19T21:20:56Z",
         "changed": [
           "roads_-88_42.sqlite",
           "roads_-88_43.sqlite",
           "roads_-88_44.sqlite",
-          "roads_-88_45.sqlite",
           "roads_-89_42.sqlite",
           "roads_-89_43.sqlite",
           "roads_-89_44.sqlite",
@@ -70,7 +69,6 @@
           "roads_-90_43.sqlite",
           "roads_-90_44.sqlite",
           "roads_-90_45.sqlite",
-          "roads_-90_46.sqlite",
           "roads_-91_42.sqlite",
           "roads_-91_43.sqlite",
           "roads_-91_44.sqlite",
@@ -86,23 +84,25 @@
         ],
         "reused": [
           "roads_-87_45.sqlite",
+          "roads_-88_45.sqlite",
           "roads_-89_45.sqlite",
           "roads_-89_46.sqlite",
+          "roads_-90_46.sqlite",
           "roads_-92_42.sqlite"
         ],
         "removed": [],
-        "full_bytes": 360117170,
-        "upload_bytes": 348562354,
-        "duration_seconds": 693.6,
+        "full_bytes": 360268722,
+        "upload_bytes": 341263282,
+        "duration_seconds": 532.94,
         "no_changes": false,
         "published": true,
-        "version": "2026-12-13-709419b617-f1-20261214061136",
+        "version": "2026-12-19-055182d90e-f1-20261220084812",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-12-14T06:11:36.296061+00:00",
-      "last_published_version": "2026-12-13-709419b617-f1-20261214061136",
-      "last_attempt_utc": "2026-12-20T08:40:41.750625+00:00",
-      "last_attempt_outcome": "started",
+      "last_successful_publication_utc": "2026-12-20T08:48:12.518025+00:00",
+      "last_published_version": "2026-12-19-055182d90e-f1-20261220084812",
+      "last_attempt_utc": "2026-12-20T08:49:40.558909+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/50601965764"
     },
     "us-dc": {
