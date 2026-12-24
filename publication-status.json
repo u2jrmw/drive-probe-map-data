@@ -2447,17 +2447,16 @@
       "last_published_version": "2026-12-23-3d1fafa676-f1-20261224105542"
     },
     "us-pa": {
-      "last_attempt_utc": "2026-12-24T17:50:54.871950+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-24T17:59:10.374447+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/51638022526",
-      "last_successful_check_utc": "2026-12-19T15:38:38.962696+00:00",
-      "source_data_utc": "2026-12-18T21:21:19Z",
+      "last_successful_check_utc": "2026-12-24T17:56:26.012068+00:00",
+      "source_data_utc": "2026-12-23T21:21:27Z",
       "last_check": {
-        "checked_utc": "2026-12-19T15:38:38.962696+00:00",
-        "source_data_utc": "2026-12-18T21:21:19Z",
+        "checked_utc": "2026-12-24T17:56:26.012068+00:00",
+        "source_data_utc": "2026-12-23T21:21:27Z",
         "changed": [
           "roads_-75_40.sqlite",
-          "roads_-75_41.sqlite",
           "roads_-76_39.sqlite",
           "roads_-76_40.sqlite",
           "roads_-76_41.sqlite",
@@ -2470,32 +2469,33 @@
           "roads_-79_39.sqlite",
           "roads_-79_40.sqlite",
           "roads_-79_41.sqlite",
-          "roads_-80_39.sqlite",
           "roads_-80_40.sqlite",
           "roads_-80_41.sqlite",
-          "roads_-80_42.sqlite",
-          "roads_-81_39.sqlite",
           "roads_-81_40.sqlite",
           "roads_-81_41.sqlite",
           "roads_-81_42.sqlite"
         ],
         "reused": [
+          "roads_-75_41.sqlite",
           "roads_-76_42.sqlite",
           "roads_-77_42.sqlite",
           "roads_-78_42.sqlite",
-          "roads_-79_42.sqlite"
+          "roads_-79_42.sqlite",
+          "roads_-80_39.sqlite",
+          "roads_-80_42.sqlite",
+          "roads_-81_39.sqlite"
         ],
         "removed": [],
-        "full_bytes": 598933581,
-        "upload_bytes": 598462541,
-        "duration_seconds": 574.52,
+        "full_bytes": 599154765,
+        "upload_bytes": 584216653,
+        "duration_seconds": 488.37,
         "no_changes": false,
         "published": true,
-        "version": "2026-12-18-58e3e00284-f1-20261219153838",
+        "version": "2026-12-23-0930e4787c-f1-20261224175626",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-12-19T15:38:38.962696+00:00",
-      "last_published_version": "2026-12-18-58e3e00284-f1-20261219153838"
+      "last_successful_publication_utc": "2026-12-24T17:56:26.012068+00:00",
+      "last_published_version": "2026-12-23-0930e4787c-f1-20261224175626"
     },
     "us-ri": {
       "last_attempt_utc": "2026-12-19T15:41:48.341210+00:00",
