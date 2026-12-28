@@ -1373,16 +1373,17 @@
       "last_published_version": "2026-12-26-4a7f2d8463-f1-20261227210211"
     },
     "us-md": {
-      "last_attempt_utc": "2026-12-28T01:24:59.221148+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-28T01:31:56.787101+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/52202010191",
-      "last_successful_check_utc": "2026-12-23T00:46:51.774863+00:00",
-      "source_data_utc": "2026-12-22T21:21:12Z",
+      "last_successful_check_utc": "2026-12-28T01:30:09.313041+00:00",
+      "source_data_utc": "2026-12-27T21:21:36Z",
       "last_check": {
-        "checked_utc": "2026-12-23T00:46:51.774863+00:00",
-        "source_data_utc": "2026-12-22T21:21:12Z",
+        "checked_utc": "2026-12-28T01:30:09.313041+00:00",
+        "source_data_utc": "2026-12-27T21:21:36Z",
         "changed": [
           "roads_-76_38.sqlite",
+          "roads_-76_39.sqlite",
           "roads_-77_38.sqlite",
           "roads_-77_39.sqlite",
           "roads_-78_38.sqlite",
@@ -1391,21 +1392,20 @@
         ],
         "reused": [
           "roads_-76_37.sqlite",
-          "roads_-76_39.sqlite",
           "roads_-77_37.sqlite",
           "roads_-80_39.sqlite"
         ],
         "removed": [],
-        "full_bytes": 261018928,
-        "upload_bytes": 243688752,
-        "duration_seconds": 735.63,
+        "full_bytes": 261121328,
+        "upload_bytes": 251446576,
+        "duration_seconds": 412.43,
         "no_changes": false,
         "published": true,
-        "version": "2026-12-22-b06a729a8a-f1-20261223004651",
+        "version": "2026-12-27-4c12401afb-f1-20261228013009",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-12-23T00:46:51.774863+00:00",
-      "last_published_version": "2026-12-22-b06a729a8a-f1-20261223004651"
+      "last_successful_publication_utc": "2026-12-28T01:30:09.313041+00:00",
+      "last_published_version": "2026-12-27-4c12401afb-f1-20261228013009"
     },
     "us-me": {
       "last_attempt_utc": "2026-12-23T00:50:02.910321+00:00",
