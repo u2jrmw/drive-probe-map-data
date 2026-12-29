@@ -1913,17 +1913,17 @@
       "last_published_version": "2026-12-27-d9a1daebfd-f1-20261228211314"
     },
     "us-ne": {
-      "last_attempt_utc": "2026-12-29T03:48:18.010537+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2026-12-29T03:52:11.638653+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/52443727978",
-      "last_successful_check_utc": "2026-12-23T21:27:05.715513+00:00",
-      "source_data_utc": "2026-12-22T21:21:12Z",
+      "last_successful_check_utc": "2026-12-29T03:50:55.585796+00:00",
+      "source_data_utc": "2026-12-28T21:21:02Z",
       "last_check": {
-        "checked_utc": "2026-12-23T21:27:05.715513+00:00",
-        "source_data_utc": "2026-12-22T21:21:12Z",
+        "checked_utc": "2026-12-29T03:50:55.585796+00:00",
+        "source_data_utc": "2026-12-28T21:21:02Z",
         "changed": [
-          "roads_-100_39.sqlite",
-          "roads_-102_41.sqlite",
+          "roads_-100_40.sqlite",
+          "roads_-100_41.sqlite",
           "roads_-104_41.sqlite",
           "roads_-96_41.sqlite",
           "roads_-97_40.sqlite",
@@ -1931,11 +1931,11 @@
           "roads_-98_40.sqlite",
           "roads_-98_41.sqlite",
           "roads_-98_42.sqlite",
-          "roads_-99_40.sqlite"
+          "roads_-99_40.sqlite",
+          "roads_-99_41.sqlite"
         ],
         "reused": [
-          "roads_-100_40.sqlite",
-          "roads_-100_41.sqlite",
+          "roads_-100_39.sqlite",
           "roads_-100_42.sqlite",
           "roads_-100_43.sqlite",
           "roads_-101_39.sqlite",
@@ -1945,6 +1945,7 @@
           "roads_-101_43.sqlite",
           "roads_-102_39.sqlite",
           "roads_-102_40.sqlite",
+          "roads_-102_41.sqlite",
           "roads_-102_42.sqlite",
           "roads_-102_43.sqlite",
           "roads_-103_39.sqlite",
@@ -1965,21 +1966,20 @@
           "roads_-97_42.sqlite",
           "roads_-98_39.sqlite",
           "roads_-99_39.sqlite",
-          "roads_-99_41.sqlite",
           "roads_-99_42.sqlite",
           "roads_-99_43.sqlite"
         ],
         "removed": [],
-        "full_bytes": 160955995,
-        "upload_bytes": 104537691,
-        "duration_seconds": 175.58,
+        "full_bytes": 161017435,
+        "upload_bytes": 118984283,
+        "duration_seconds": 227.59,
         "no_changes": false,
         "published": true,
-        "version": "2026-12-22-04436cdd22-f1-20261223212705",
+        "version": "2026-12-28-79825b53ea-f1-20261229035055",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-12-23T21:27:05.715513+00:00",
-      "last_published_version": "2026-12-22-04436cdd22-f1-20261223212705"
+      "last_successful_publication_utc": "2026-12-29T03:50:55.585796+00:00",
+      "last_published_version": "2026-12-28-79825b53ea-f1-20261229035055"
     },
     "us-nh": {
       "last_attempt_utc": "2026-12-23T21:31:04.015580+00:00",
