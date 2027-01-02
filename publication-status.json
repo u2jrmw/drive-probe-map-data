@@ -1127,16 +1127,15 @@
       "last_published_version": "2027-01-01-c6d4f64f00-f1-20270102153943"
     },
     "us-in": {
-      "last_attempt_utc": "2027-01-02T15:42:25.432078+00:00",
-      "last_attempt_outcome": "started",
+      "last_attempt_utc": "2027-01-02T15:49:54.502145+00:00",
+      "last_attempt_outcome": "success",
       "last_run_url": "https://github.com/u2jrmw/drive-probe-map-data/actions/runs/53318343920",
-      "last_successful_check_utc": "2026-12-27T15:40:37.306952+00:00",
-      "source_data_utc": "2026-12-26T21:21:21Z",
+      "last_successful_check_utc": "2027-01-02T15:47:21.758911+00:00",
+      "source_data_utc": "2027-01-01T21:22:00Z",
       "last_check": {
-        "checked_utc": "2026-12-27T15:40:37.306952+00:00",
-        "source_data_utc": "2026-12-26T21:21:21Z",
+        "checked_utc": "2027-01-02T15:47:21.758911+00:00",
+        "source_data_utc": "2027-01-01T21:22:00Z",
         "changed": [
-          "roads_-85_38.sqlite",
           "roads_-85_39.sqlite",
           "roads_-85_40.sqlite",
           "roads_-85_41.sqlite",
@@ -1144,7 +1143,6 @@
           "roads_-86_39.sqlite",
           "roads_-86_40.sqlite",
           "roads_-86_41.sqlite",
-          "roads_-87_37.sqlite",
           "roads_-87_38.sqlite",
           "roads_-87_39.sqlite",
           "roads_-87_40.sqlite",
@@ -1152,24 +1150,26 @@
           "roads_-88_37.sqlite",
           "roads_-88_38.sqlite",
           "roads_-88_39.sqlite",
-          "roads_-88_40.sqlite",
           "roads_-88_41.sqlite"
         ],
         "reused": [
+          "roads_-85_38.sqlite",
+          "roads_-87_37.sqlite",
+          "roads_-88_40.sqlite",
           "roads_-89_37.sqlite",
           "roads_-89_38.sqlite"
         ],
         "removed": [],
-        "full_bytes": 360527366,
-        "upload_bytes": 360314374,
-        "duration_seconds": 275.41,
+        "full_bytes": 360760838,
+        "upload_bytes": 352818694,
+        "duration_seconds": 444.61,
         "no_changes": false,
         "published": true,
-        "version": "2026-12-26-9783afd709-f1-20261227154037",
+        "version": "2027-01-01-0623e8b533-f1-20270102154721",
         "dry_run": false
       },
-      "last_successful_publication_utc": "2026-12-27T15:40:37.306952+00:00",
-      "last_published_version": "2026-12-26-9783afd709-f1-20261227154037"
+      "last_successful_publication_utc": "2027-01-02T15:47:21.758911+00:00",
+      "last_published_version": "2027-01-01-0623e8b533-f1-20270102154721"
     },
     "us-ks": {
       "last_attempt_utc": "2026-12-27T15:46:49.544222+00:00",
